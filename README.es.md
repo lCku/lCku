@@ -1,4 +1,5 @@
 # Jose Marmol (`lCku`)
+[Read in English](README.md)
 
 **Junior Automation Builder & Technical Systems Support**  
 100% remoto desde Venezuela · Híbrido o presencial en Caracas
