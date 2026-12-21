@@ -1,31 +1,19 @@
-# Jose Marmol (`lCku`)
-[Read in English](README.md)
+### Hola, soy Jose Marmol (`lCku`)
 
-**Junior Automation Builder & Technical Systems Support**  
-100% remoto desde Venezuela · Híbrido o presencial en Caracas
+**QA Funcional · Soporte Técnico Remoto · Automatización y Soluciones Web con IA**
 
-Construcción y mantenimiento de flujos de automatización, pipelines de audio/visión en tiempo real y utilidades de sistemas en Linux headless y Windows mediante un flujo estructurado asistido por IA, respaldado por servicios activos 24/7, suites de pruebas automatizadas y controles operativos de seguridad.
+Me enfoco en detectar lo que falla antes de que llegue al usuario final, entender el porqué operativo de cada problema y entregar páginas web y automatizaciones prácticas de forma rápida apoyado en herramientas de IA.
 
----
+#### Proyectos Reales Entregados
+- **`freelance-hq`** — Sistema web propio de CRM, finanzas y control de tasas para operación diaria desde PC y móvil.
+- **`petshop-proto`** — Demo web funcional lista para comercios locales.
+- **`live-translate-lcku`** — Herramienta funcional de subtítulos y traducción en vivo para creadores y transmisiones.
+- **`Refugio · Caracas`** — Proyecto web interactivo en desarrollo.
 
-## Stack Técnico
+#### En qué puedo ayudarte
+- **Auditoría QA Funcional previa a lanzamiento (48–72h):** Pruebas manuales de punta a punta de tu web o app con reporte claro de fallos y capturas.
+- **Landing Page / Catálogo Web Funcional:** Vitrina rápida y adaptable a móvil para negocios locales.
+- **Automatización Práctica y Soporte Operativo Remoto:** Ordenar formularios, alertas, reportes y diagnóstico técnico en Windows y Linux básico.
 
-* **Lenguajes y Runtimes:** Node.js (ESM/CJS, `node:sqlite`, `node:test`), .NET 8 / C# / WPF / Win32 GDI Loopback (`0` NuGets), Vanilla JS (`0` `innerHTML`), PowerShell
-* **Sistemas, Red y Operación:** Linux (`systemd`), SSH, Tailscale, `ufw`, Git
-* **Integraciones y APIs:** Telegram Bot API, IMAP (`EXAMINE` + `BODY.PEEK`), Gemini Live API (`@google/genai`), pasarelas LLM compatibles con OpenAI
-
----
-
-## Repositorios Públicos
-
-* **[`nix-autonomous-ecosystem`](https://github.com/lCku/nix-autonomous-ecosystem)** — Servicios Nix 24/7 en Linux headless (`nix-harness.service`, `nix-brain.service`, `freellmapi.service`) y `freelance-hq`, con `16/16` suites de pruebas (`102/102 PASS`), consumo de `51.1 MB` de RAM en el harness, `0` archivos `.node`, `0` archivos `.js` huérfanos, guardia `pre-tool-guard.mjs` y `SANITIZE CHECK PASS: 0 findings`.
-* **[`live-translate-lcku`](https://github.com/lCku/live-translate-lcku)** — Pipeline de traducción y visión Live Lens en tiempo real en Node.js usando Gemini Live API (`@google/genai`), pasarela LLM compatible con OpenAI y logger redactado (push público programado tras prueba en vivo post-LOA).
-* **[`LostArk-Resumen`](https://github.com/lCku/LostArk-Resumen)** — Web comunitaria previa.
-
----
-
-## Estándares Operativos y Modalidad
-
-* **Seguridad e Higiene:** Aislamiento estricto entre contextos privados y públicos, permisos `.env` en `600`, validaciones SSRF (`403 SSRF_BLOCKED`), `0` `innerHTML` y simulación 100% paper (sin dinero real ni mutación de estrategias por LLM).
-* **Trabajo y Cobro:** Disponible para roles/contratos remotos desde Venezuela o modalidad híbrida/presencial en Caracas; cobros vía USDT (TRC-20 / BEP-20), Binance Pay, AirTM y plataformas con escrow (LaborX / Contra).
-* **Contacto:** `isjoh05@gmail.com` · [LinkedIn](https://www.linkedin.com/in/isjoh05)
+📍 Caracas, Venezuela · 100% Remoto (ES Nativo / EN Funcional)  
+🔗 LinkedIn: [linkedin.com/in/isjoh05](https://www.linkedin.com/in/isjoh05)
